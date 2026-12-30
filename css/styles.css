@@ -1,0 +1,26 @@
+:root {
+  --white: #ffffff;
+  --grey: #949494;
+  --blue-800: #242742;
+  --blue-700: #36384d;
+  --red: #ff6155;
+  --gradient: linear-gradient(to right, #ff6a3a, #ff527b);
+
+  --font-family: "Roboto", sans-serif;
+  --text-preset-1: 700 3.5rem / 1 var(--font-family);
+  --text-preset-1-mobile: 700 2.5rem / 1 var(--font-family);
+  --text-preset-2-bold: 700 1rem / 1.5 var(--font-family);
+  --text-preset-2-regular: 400 1rem / 1.5 var(--font-family);
+  --text-preset-3: 700 0.75rem / 1.5 var(--font-family);
+
+  --spacing-100: 0.5rem;
+  --spacing-200: 1rem;
+  --spacing-300: 1.5rem;
+  --spacing-400: 2rem;
+  --spacing-500: 2.5rem;
+  --spacing-600: 3rem;
+  --spacing-800: 4rem;
+  --spacing-900: 4.5rem;
+  --spacing-1300: 6.5rem;
+}
+
