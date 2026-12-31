@@ -254,8 +254,7 @@ img {
     align-items: center;
     gap: var(--spacing-800);
     width: 56.5rem;
-    padding-block: var(--spacing-300);
-    padding-inline: var(--spacing-400);
+    padding: var(--spacing-400);
   }
 
   .signup picture {
