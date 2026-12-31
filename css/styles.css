@@ -88,12 +88,12 @@ img {
 
 .benefits {
   display: grid;
-  gap: 10px;
+  gap: 0.625rem;
   list-style: none;
 }
 
 .benefits li {
-  padding: 0 0 0 37px;
+  padding: 0 0 0 2.3125rem;
   background: url("../assets/images/icon-list.svg") no-repeat 0 2px;
 }
 
