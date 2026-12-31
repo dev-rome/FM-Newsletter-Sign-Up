@@ -4,7 +4,7 @@ My solution to the [Newsletter sign-up form with success message challenge](http
 
 ![Frontend Mentor design preview of the newsletter sign-up form](./preview.jpg)
 
-**Status:** in progress. The design tokens are set up; the page itself isn't built yet.
+**Status:** in progress. The HTML and CSS are finished; the JavaScript for validation and the success message is next.
 
 ## The challenge
 
@@ -13,13 +13,14 @@ Users should be able to:
 - [ ] Add their email and submit the form
 - [ ] See a success message with their email after successfully submitting the form
 - [ ] See a validation message if the field is empty or the email address is not formatted correctly
-- [ ] View the optimal layout for their device's screen size
-- [ ] See hover and focus states for all interactive elements on the page
+- [x] View the optimal layout for their device's screen size
+- [x] See hover and focus states for all interactive elements on the page
 
 ## Built with
 
-- HTML
-- CSS custom properties
+- Semantic HTML
+- CSS custom properties, Grid and Flexbox
+- Mobile-first workflow
 - JavaScript, with no frameworks or build step
 
 ## Running it locally
