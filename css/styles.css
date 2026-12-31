@@ -18,7 +18,7 @@
   --blue-800: #242742;
   --blue-700: #36384d;
   --red: #ff6155;
-  --gradient: linear-gradient(to left, #ff6a3a, #ff527b);
+  --gradient: linear-gradient(to right, #ff6a3a, #ff527b);
 
   --font-family: "Roboto", sans-serif;
   --text-preset-1: 700 3.5rem / 1 var(--font-family);
@@ -89,7 +89,7 @@ img {
 
 .benefits {
   display: grid;
-  gap: 0.625rem;
+  gap: var(--spacing-100);
   list-style: none;
 }
 
@@ -167,7 +167,6 @@ img {
 .button:hover,
 .button:focus-visible {
   background-image: var(--gradient);
-  box-shadow: 0 16px 32px color-mix(in srgb, var(--red) 50%, transparent);
 }
 
 .button:focus-visible {
@@ -179,19 +178,15 @@ img {
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  gap: var(--spacing-500);
-  padding-block: var(--spacing-500);
+  gap: var(--spacing-400);
+  padding-block: var(--spacing-500) var(--spacing-900);
   padding-inline: var(--spacing-300);
 }
 
 .success__content {
   display: grid;
-  gap: var(--spacing-300);
+  gap: var(--spacing-400);
   padding-block-start: var(--spacing-1300);
-}
-
-.success__content img {
-  margin-block-end: var(--spacing-200);
 }
 
 .success__content strong {
@@ -210,7 +205,7 @@ img {
   .card {
     min-height: 0;
     border-radius: 36px;
-    box-shadow: 0 16px 64px rgb(0 0 0 / 25%);
+    box-shadow: 0 15px 60px rgb(0 0 0 / 25%);
   }
 
   .title {
@@ -232,9 +227,19 @@ img {
     padding: 0;
   }
 
+  .form {
+    margin-block-start: 0;
+  }
+
+  .form__input {
+    margin-block-end: var(--spacing-200);
+  }
+
   .success {
+    justify-content: center;
     width: 31.5rem;
-    padding-block: var(--spacing-600) var(--spacing-800);
+    min-height: 32.5rem;
+    padding-block: var(--spacing-600);
     padding-inline: var(--spacing-800);
   }
 
@@ -248,12 +253,20 @@ img {
     grid-template-columns: 1fr 25rem;
     align-items: center;
     gap: var(--spacing-800);
-    width: 58rem;
+    width: 56.5rem;
     padding-block: var(--spacing-300);
-    padding-inline: var(--spacing-800) var(--spacing-300);
+    padding-inline: var(--spacing-400);
   }
 
   .signup picture {
     order: 1;
+  }
+
+  .signup__content {
+    gap: var(--spacing-400);
+  }
+
+  .form__input {
+    margin-block-end: var(--spacing-300);
   }
 }
