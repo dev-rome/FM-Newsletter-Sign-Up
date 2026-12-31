@@ -62,7 +62,6 @@ img {
 }
 
 .card {
-  min-height: 100vh;
   min-height: 100svh;
   background-color: var(--white);
 }
@@ -78,7 +77,7 @@ img {
 .signup__image {
   width: 100%;
   height: auto;
-  border-radius: 0 0 1rem 1rem;
+  border-radius: 0 0 16px 16px;
 }
 
 .signup__content {
@@ -89,26 +88,26 @@ img {
 
 .benefits {
   display: grid;
-  gap: 0.625rem;
+  gap: 10px;
   list-style: none;
 }
 
 .benefits li {
-  padding-left: 2.3125rem;
-  background: url("../assets/images/icon-list.svg") no-repeat 0 0.125rem;
+  padding: 0 0 0 37px;
+  background: url("../assets/images/icon-list.svg") no-repeat 0 2px;
 }
 
 .form {
   display: grid;
-  margin-top: var(--spacing-200);
+  margin: var(--spacing-200) 0 0;
 }
 
 .form__labels {
   display: flex;
   flex-wrap: wrap;
   justify-content: space-between;
-  column-gap: var(--spacing-200);
-  margin-bottom: var(--spacing-100);
+  gap: 0 var(--spacing-200);
+  margin: 0 0 var(--spacing-100);
   font: var(--text-preset-3);
 }
 
@@ -118,11 +117,11 @@ img {
 
 .form__input {
   width: 100%;
-  height: 3.5rem;
-  margin-bottom: var(--spacing-300);
-  padding-inline: var(--spacing-300);
+  min-height: 3.5rem;
+  margin: 0 0 var(--spacing-300);
+  padding: 0 var(--spacing-300);
   border: 1px solid color-mix(in srgb, var(--grey) 50%, transparent);
-  border-radius: 0.5rem;
+  border-radius: 8px;
   background-color: var(--white);
   color: inherit;
   font: inherit;
@@ -157,7 +156,7 @@ img {
   min-height: 3.5rem;
   padding: var(--spacing-200);
   border: 0;
-  border-radius: 0.5rem;
+  border-radius: 8px;
   background-color: var(--blue-800);
   color: var(--white);
   font: var(--text-preset-2-bold);
@@ -167,7 +166,7 @@ img {
 .button:hover,
 .button:focus-visible {
   background-image: var(--gradient);
-  box-shadow: 0 1rem 2rem color-mix(in srgb, var(--red) 50%, transparent);
+  box-shadow: 0 16px 32px color-mix(in srgb, var(--red) 50%, transparent);
 }
 
 .button:focus-visible {
@@ -180,16 +179,17 @@ img {
   flex-direction: column;
   justify-content: space-between;
   gap: var(--spacing-500);
-  padding: 18svh var(--spacing-300) var(--spacing-500);
+  padding: var(--spacing-500) var(--spacing-300);
 }
 
 .success__content {
   display: grid;
   gap: var(--spacing-300);
+  padding: var(--spacing-1300) 0 0;
 }
 
 .success__content img {
-  margin-bottom: var(--spacing-200);
+  margin: 0 0 var(--spacing-200);
 }
 
 .success__content strong {
@@ -200,15 +200,14 @@ img {
   main {
     display: grid;
     place-items: center;
-    min-height: 100vh;
     min-height: 100svh;
     padding: var(--spacing-300) var(--spacing-200);
   }
 
   .card {
     min-height: 0;
-    border-radius: 2.25rem;
-    box-shadow: 0 1rem 4rem rgb(0 0 0 / 25%);
+    border-radius: 36px;
+    box-shadow: 0 16px 64px rgb(0 0 0 / 25%);
   }
 
   .title {
@@ -223,7 +222,7 @@ img {
   }
 
   .signup__image {
-    border-radius: 1rem;
+    border-radius: 16px;
   }
 
   .signup__content {
@@ -234,6 +233,10 @@ img {
     width: 31.5rem;
     padding: var(--spacing-600) var(--spacing-800) var(--spacing-800);
   }
+
+  .success__content {
+    padding: 0;
+  }
 }
 
 @media (min-width: 60rem) {
@@ -242,8 +245,7 @@ img {
     align-items: center;
     gap: var(--spacing-800);
     width: 58rem;
-    padding: var(--spacing-300);
-    padding-left: var(--spacing-800);
+    padding: var(--spacing-300) var(--spacing-300) var(--spacing-300) var(--spacing-800);
   }
 
   .signup picture {
