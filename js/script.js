@@ -3,6 +3,8 @@
 const form = document.querySelector(".form");
 const formInput = document.querySelector(".form__input");
 const errorMessage = document.querySelector(".form__error");
+const signupSection = document.querySelector("#signup");
+const successSection = document.querySelector("#success");
 
 function isValidEmail() {
     const email = formInput.value.trim();
@@ -20,11 +22,17 @@ function clearError() {
     formInput.removeAttribute("aria-invalid");
 }
 
+function showSuccess() {
+    signupSection.hidden = true;
+    successSection.hidden = false;
+}
+
 form.addEventListener("submit", (e) => {
     e.preventDefault();
     if (!isValidEmail()) {
         showError();
     } else {
         clearError();
+        showSuccess();
     }
 });
