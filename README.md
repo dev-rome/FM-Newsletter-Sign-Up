@@ -2,26 +2,34 @@
 
 My solution to the [Newsletter sign-up form with success message challenge](https://www.frontendmentor.io/challenges/newsletter-signup-form-with-success-message-3FC1AZbNrv) on Frontend Mentor.
 
-![Frontend Mentor design preview of the newsletter sign-up form](./preview.jpg)
+![The newsletter sign-up form on desktop, with an illustration beside it](./design/screenshot.png)
 
-**Status:** in progress. The HTML and CSS are finished; the JavaScript for validation and the success message is next.
+- **Live site:** [fm-newsletter-signup-app.netlify.app](https://fm-newsletter-signup-app.netlify.app/)
+- **Solution:** [View on Frontend Mentor](https://www.frontendmentor.io/solutions/accessible-newsletter-sign-up-form-with-vanilla-javascript-zdGtI6pm2v)
 
 ## The challenge
 
 Users should be able to:
 
-- [ ] Add their email and submit the form
-- [ ] See a success message with their email after successfully submitting the form
-- [ ] See a validation message if the field is empty or the email address is not formatted correctly
-- [x] View the optimal layout for their device's screen size
-- [x] See hover and focus states for all interactive elements on the page
+- Add their email and submit the form
+- See a success message with their email after successfully submitting the form
+- See a validation message if the field is empty or the email address is not formatted correctly
+- View the optimal layout for their device's screen size
+- See hover and focus states for all interactive elements on the page
 
 ## Built with
 
 - Semantic HTML
 - CSS custom properties, Grid and Flexbox
 - Mobile-first workflow
-- JavaScript, with no frameworks or build step
+- Vanilla JavaScript, with no build step
+
+## How it works
+
+- Submitting checks the email with the browser's built-in `checkValidity()`, and shows an error if it is empty or badly formatted.
+- The error clears as soon as the email becomes valid.
+- A valid email swaps the form for a success message showing that address. Dismissing it brings back an empty form.
+- Keyboard focus moves with each swap, so keyboard and screen reader users keep their place.
 
 ## Running it locally
 
@@ -32,8 +40,8 @@ Open `index.html` in a browser. There is nothing to install.
 ```text
 ├── assets/         Images and Roboto font files
 ├── css/styles.css  Design tokens and styles
-├── design/         JPG designs for mobile, desktop and each state
-├── js/script.js    Form behaviour
+├── design/         JPG designs and a screenshot of the finished page
+├── js/script.js    Email validation and switching between the two cards
 ├── index.html
 └── style-guide.md  Colors, fonts and layout widths from the challenge
 ```
@@ -56,6 +64,23 @@ h1 {
   font: var(--text-preset-1-mobile);
 }
 ```
+
+## What I learned
+
+**Validation belongs to the input.** I first called `checkValidity()` on the email text and got an error. The method lives on the input element, because that's what knows the field's type and rules.
+
+```js
+return formInput.checkValidity();
+```
+
+**Order matters when moving focus.** A hidden element can't receive focus, so the success section has to be visible before I focus its heading.
+
+```js
+successSection.hidden = false;
+successTitle.focus();
+```
+
+**The `input` event gives quicker feedback.** It runs on every change to the field, so the error clears as soon as the email is valid, without submitting again.
 
 ## Author
 
