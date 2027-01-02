@@ -49,4 +49,10 @@ form.addEventListener("submit", (e) => {
     }
 });
 
+formInput.addEventListener("input", () => {
+    if (isValidEmail()) {
+        clearError();
+    }
+});
+
 btnDismiss.addEventListener("click", showSignup);
