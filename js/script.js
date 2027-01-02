@@ -6,6 +6,7 @@ const errorMessage = document.querySelector(".form__error");
 const signupSection = document.querySelector("#signup");
 const successSection = document.querySelector("#success");
 const successEmail = document.querySelector("#success-email");
+const btnDismiss = document.querySelector("#dismiss");
 
 function isValidEmail() {
     const email = formInput.value.trim();
@@ -29,6 +30,12 @@ function showSuccess() {
     successEmail.textContent = formInput.value;
 }
 
+function showSignup() {
+    signupSection.hidden = false;
+    successSection.hidden = true;
+    form.reset();
+}
+
 form.addEventListener("submit", (e) => {
     e.preventDefault();
     if (!isValidEmail()) {
@@ -38,3 +45,5 @@ form.addEventListener("submit", (e) => {
         showSuccess();
     }
 });
+
+btnDismiss.addEventListener("click", showSignup);
