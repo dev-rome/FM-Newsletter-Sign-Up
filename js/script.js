@@ -28,7 +28,7 @@ function clearError() {
 function showSuccess() {
     signupSection.hidden = true;
     successSection.hidden = false;
-    successEmail.textContent = formInput.value;
+    successEmail.textContent = formInput.value.trim();
     successTitle.focus();
 }
 
