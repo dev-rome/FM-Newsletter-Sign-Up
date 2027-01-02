@@ -5,6 +5,7 @@ const formInput = document.querySelector(".form__input");
 const errorMessage = document.querySelector(".form__error");
 const signupSection = document.querySelector("#signup");
 const successSection = document.querySelector("#success");
+const successEmail = document.querySelector("#success-email");
 
 function isValidEmail() {
     const email = formInput.value.trim();
@@ -25,6 +26,7 @@ function clearError() {
 function showSuccess() {
     signupSection.hidden = true;
     successSection.hidden = false;
+    successEmail.textContent = formInput.value;
 }
 
 form.addEventListener("submit", (e) => {
